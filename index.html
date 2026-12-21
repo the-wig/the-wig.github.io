@@ -12,73 +12,80 @@
 <body>
   <main>
     <header>
-      <h1>Ludwig Perez</h1>
-      <p>Engineer &amp; STEM mentor, Rice University 🦉</p>
-      <nav>
-        <a href="mailto:lbp1@rice.edu">email</a> ·
+      <div class="identity">
+        <h1>Ludwig Perez</h1>
+        <p>Engineer &amp; STEM mentor, Rice University 🦉</p>
+      </div>
+      <nav aria-label="Contact">
+        <a href="mailto:lbp1@rice.edu">email</a>
         <a href="https://www.linkedin.com/in/ludwig-perez">linkedin</a>
       </nav>
       <blockquote>“Who is this for, and what happens when it breaks?”</blockquote>
     </header>
 
-    <p>Hi! I’m an Electrical Engineering student at Rice University who likes building things and finding where they fail: from a xylophone you play with your feet to Rowhammer attacks on GPU memory. Right now, I’m most curious about semiconductor devices, quantum materials, low-power hardware, and hardware security.</p>
+    <p class="intro">Hi! I’m an Electrical Engineering student at Rice University who likes building things and finding where they fail: from a xylophone you play with your feet to Rowhammer attacks on GPU memory. Right now, I’m most curious about semiconductor devices, quantum materials, low-power hardware, and hardware security.</p>
 
-    <section>
-      <h2>Education</h2>
-      <h3>Rice University <span>Class of 2030</span></h3>
-      <p>B.S. Electrical &amp; Computer Engineering</p>
-      <dl>
-        <dt>Taken</dt>
-        <dd><mark>Computational Thinking</mark> <mark>Calculus II</mark> <mark>Mechanics</mark>
-        <dt>Spring ’27</dt>
-        <dd><mark>Fundamentals of Computer Engineering</mark> <mark>Electricity &amp; Magnetism</mark> <mark>Honors Multivariable Calculus</mark> <mark>Introduction to Proof Writing</mark></dd>
-      </dl>
-    </section>
+    <div class="resume-grid">
+      <div class="column">
+        <section class="projects-card">
+          <h2>Things I’ve built</h2>
+          <h3>Steppaphone <span>Summer 2026</span></h3>
+          <p>A public xylophone you play by stepping on it, built with my team in the Rice Emerging Scholars Program. I pitched the idea, designed the stepping mechanism (then redesigned it after testing), did woodworking, and learned CAD and 3D printing along the way.</p>
+          <h3>Wigpedals <span>Fall 2026</span></h3>
+          <p>What happens if hexagons keep growing but can never overlap? I wrote a Python simulation to find out, inspired by series and geometry in Calculus II.</p>
+        </section>
 
-    <section>
-      <h2>Things I’ve built</h2>
+        <section class="education-card">
+          <h2>Education</h2>
+          <h3>Rice University <span>Class of 2030</span></h3>
+          <p>B.S. Electrical &amp; Computer Engineering</p>
+          <dl class="courses">
+            <dt>Taken</dt>
+            <dd><mark>Computational Thinking</mark> <mark>Calculus II</mark> <mark>Mechanics</mark></dd>
+            <dt>Spring ’27</dt>
+            <dd><mark>Fundamentals of Computer Engineering</mark> <mark>Electricity &amp; Magnetism</mark> <mark>Honors Multivariable Calculus</mark> <mark>Introduction to Proof Writing</mark></dd>
+          </dl>
+        </section>
+      </div>
 
-      <h3>Steppaphone <span>Summer 2026</span></h3>
-      <p>A public xylophone you play by stepping on it, built with my team in the Rice Emerging Scholars Program. I pitched the idea, designed the stepping mechanism (then redesigned it after testing), did woodworking, and learned CAD and 3D printing along the way.</p>
+      <div class="column">
+        <section class="teams-card">
+          <h2>People &amp; teams</h2>
+          <h3>CyberPatriot, team captain <span>2025–26</span></h3>
+          <p>Gold Tier semifinalist, 3rd in the Texas State Round. Linux hardening, Cisco configuration, and mentoring.</p>
+          <h3>STEM mentor, Campbell Memorial Library <span>2026</span></h3>
+          <p>Weekly hands-on engineering for 50+ elementary students.</p>
+          <h3>STEM tutor, Salvation Army Kroc Center <span>2024–25</span></h3>
+          <p>Math with 20+ K–6 students.</p>
+        </section>
 
-      <h3>Wigpedals <span>Fall 2026</span></h3>
-      <p>What happens if hexagons keep growing but can never overlap? I wrote a Python simulation to find out, inspired by series and geometry in Calculus II.</p>
-    </section>
+        <section class="talk-card">
+          <h2>Talks</h2>
+          <h3>A Story of Llamas and Hammers <span>June 2026</span></h3>
+          <p>My solo BSidesSATX talk on GPU Rowhammer: how flipping bits in memory can corrupt AI model weights or escalate privileges, and what defenses can do. Built on the GPUHammer and GPUBreach papers, with my own Python visuals. <a href="https://www.youtube.com/watch?v=C8D_YHV-Xx8">Watch it</a></p>
+        </section>
+      </div>
 
-    <section>
-      <h2>Talks</h2>
-      <h3>A Story of Llamas and Hammers <span>June 2026</span></h3>
-      <p>My solo BSidesSATX talk on GPU Rowhammer: how flipping bits in memory can corrupt AI model weights or escalate privileges, and what defenses can do. Built on the GPUHammer and GPUBreach papers, with my own Python visuals. <a href="https://www.youtube.com/watch?v=C8D_YHV-Xx8">Watch it</a></p>
-    </section>
-
-    <section>
-      <h2>People &amp; teams</h2>
-      <h3>CyberPatriot, team captain <span>2025–26</span></h3>
-      <p>Gold Tier semifinalist, 3rd in the Texas State Round. Linux hardening, Cisco configuration, and mentoring.</p>
-      <h3>STEM mentor, Campbell Memorial Library <span>2026</span></h3>
-      <p>Weekly hands-on engineering for 50+ elementary students.</p>
-      <h3>STEM tutor, Salvation Army Kroc Center <span>2024–25</span></h3>
-      <p>Math with 20+ K–6 students.</p>
-      <h3>Computer Science Club, founder</h3>
-    </section>
-
-    <section>
-      <h2>Toolbox</h2>
-      <dl>
-        <dt>Code</dt>
-        <dd>Python, C/C++, Java, Bash, Verilog</dd>
-        <dt>Tools</dt>
-        <dd>Linux, Git, Docker, cocotb, Icarus Verilog, CAD</dd>
-        <dt>Hands</dt>
-        <dd>3D printing, breadboarding, soldering, woodworking</dd>
-        <dt>Certified</dt>
-        <dd>PCEP (Python), IT Specialist (Java)</dd>
-        <dt>Speaks</dt>
-        <dd>English, Spanish</dd>
-        <dt>Competition</dt>
-        <dd>9th nationally, UCF programming competition, Division I (2025)</dd>
-      </dl>
-    </section>
+      <div class="column">
+        <section class="toolbox-card">
+          <h2>Toolbox</h2>
+          <dl class="toolbox">
+            <dt>Code</dt>
+            <dd>Python, C/C++, Java, Bash, Verilog</dd>
+            <dt>Tools</dt>
+            <dd>Linux, Git, Docker, cocotb, Icarus Verilog, CAD</dd>
+            <dt>Hands</dt>
+            <dd>3D printing, breadboarding, soldering, woodworking</dd>
+            <dt>Certified</dt>
+            <dd>PCEP (Python), IT Specialist (Java)</dd>
+            <dt>Speaks</dt>
+            <dd>English, Spanish</dd>
+            <dt>Competition</dt>
+            <dd>9th nationally, UCF programming competition, Division I (2025)</dd>
+          </dl>
+        </section>
+      </div>
+    </div>
 
     <footer>Last updated December 2026</footer>
   </main>
