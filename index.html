@@ -1,94 +1,244 @@
-<!DOCTYPE html>
-<html lang="en-US">
-
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Ludwig Perez: ECE student at Rice University. Semiconductor devices, low-power hardware, and hardware security.">
-  <title>Ludwig Perez</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-  <main>
-    <header>
-      <div class="identity">
-        <h1>Ludwig Perez</h1>
-        <p>Engineer &amp; STEM mentor, Rice University 🦉</p>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ludwig Perez — Engineer & Builder</title>
+    <meta
+      name="description"
+      content="Ludwig Perez is an Electrical and Computer Engineering student at Rice University building hardware, exploring geometry, and making complex ideas understandable."
+    />
+    <meta name="author" content="Ludwig Perez" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#" aria-label="Ludwig Perez, home">
+          <span class="brand-mark">LP</span>
+          <span>Ludwig Perez</span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="mailto:lbp1@rice.edu">Email</a>
+          <a
+            class="nav-icon"
+            href="https://github.com/the-wig"
+            aria-label="GitHub"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GH ↗</a
+          >
+        </nav>
       </div>
-      <nav aria-label="Contact">
-        <a href="mailto:lbp1@rice.edu">email</a>
-        <a href="https://www.linkedin.com/in/ludwig-perez">linkedin</a>
-      </nav>
-      <blockquote>“Who is this for, and what happens when it breaks?”</blockquote>
     </header>
 
-    <p class="intro">Hi! I’m an Electrical Engineering student at Rice University who likes building things and finding where they fail: from a xylophone you play with your feet to Rowhammer attacks on GPU memory. Right now, I’m most curious about semiconductor devices, quantum materials, low-power hardware, and hardware security.</p>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="status-dot"></span> Building at Rice University
+          </p>
+          <h1 id="hero-title">I make complex ideas <em>tangible.</em></h1>
+          <p class="hero-lead">
+            Engineer, builder, and curious human. I turn constraints into
+            working systems — and keep asking what happens next.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work"
+              >See what I've built <span>↓</span></a
+            >
+            <a
+              class="button button-quiet"
+              href="https://www.linkedin.com/in/ludwig-perez"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn ↗</a
+            >
+          </div>
+        </div>
 
-    <div class="resume-grid">
-      <div class="column">
-        <section class="projects-card">
-          <h2>Things I’ve built</h2>
-          <h3>Steppaphone <span>Summer 2026</span></h3>
-          <p>A public xylophone you play by stepping on it, built with my team in the Rice Emerging Scholars Program. I pitched the idea, designed the stepping mechanism (then redesigned it after testing), did woodworking, and learned CAD and 3D printing along the way.</p>
-          <h3>Wigpedals <span>Fall 2026</span></h3>
-          <p>What happens if hexagons keep growing but can never overlap? I wrote a Python simulation to find out, inspired by series and geometry in Calculus II.</p>
-        </section>
+        <aside class="hero-card" aria-label="At a glance">
+          <div class="card-top">
+            <span>At a glance</span>
+            <span>2026—30</span>
+          </div>
+          <div class="card-main">
+            <strong>ECE</strong>
+            <span>Rice University<br />Houston, TX</span>
+          </div>
+          <div class="card-stats">
+            <div><strong>02</strong><span>Projects in progress</span></div>
+            <div><strong>50+</strong><span>Students mentored</span></div>
+          </div>
+        </aside>
+      </section>
 
-        <section class="education-card">
-          <h2>Education</h2>
-          <h3>Rice University <span>Class of 2030</span></h3>
-          <p>B.S. Electrical &amp; Computer Engineering</p>
-          <dl class="courses">
-            <dt>Taken</dt>
-            <dd><mark>Computational Thinking</mark> <mark>Calculus II</mark> <mark>Mechanics</mark></dd>
-            <dt>Spring ’27</dt>
-            <dd><mark>Fundamentals of Computer Engineering</mark> <mark>Electricity &amp; Magnetism</mark> <mark>Honors Multivariable Calculus</mark> <mark>Introduction to Proof Writing</mark></dd>
-          </dl>
-        </section>
+      <section class="work" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p>Selected work</p>
+          <h2 id="work-title">Built to be understood.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project project-featured">
+            <div class="project-top">
+              <span class="project-number">01</span>
+              <span class="project-year">Summer 2026</span>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">Hardware / Team build</p>
+              <h3>Steppaphone</h3>
+              <p>
+                A public xylophone played by stepping on it. We pitched the
+                idea, designed the mechanism, and got it working — despite a
+                first design that would not reliably return.
+              </p>
+              <a
+                class="poster-link"
+                href="https://media.licdn.com/dms/image/v2/D562DAQGAGPjb3HKu-g/profile-treasury-image-shrink_1280_1280/B56Z.vBb4iGcAY-/0/1785347817502?e=1798664400&amp;v=beta&amp;t=5k8t3tWeVt723yW7FcD12zXqq1KLvga6xfWMzbUWGIA"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View the Steppaphone poster presentation"
+              >
+                <img
+                  src="https://media.licdn.com/dms/image/v2/D562DAQGAGPjb3HKu-g/profile-treasury-image-shrink_1280_1280/B56Z.vBb4iGcAY-/0/1785347817502?e=1798664400&amp;v=beta&amp;t=5k8t3tWeVt723yW7FcD12zXqq1KLvga6xfWMzbUWGIA"
+                  alt="Steppaphone poster presentation preview"
+                />
+                <span>View poster <b>↗</b></span>
+              </a>
+              <ul class="tags" aria-label="Technologies used">
+                <li>CAD</li>
+                <li>3D printing</li>
+                <li>Woodworking</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-top">
+              <span class="project-number">02</span>
+              <span class="project-year">Fall 2026</span>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">Python / Geometry</p>
+              <h3>Wigpedals</h3>
+              <p>
+                What happens when growing regular hexagons reject overlapping
+                placements? A simulation for turning mathematical rules into
+                testable code.
+              </p>
+              <a
+                class="project-link"
+                href="https://github.com/the-wig/wigpedals"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View code <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-top">
+              <span class="project-number">03</span>
+              <span class="project-year">June 2026</span>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">Talk / Security</p>
+              <h3>A Story of Llamas and Hammers</h3>
+              <p>
+                A solo BSidesSATX talk explaining GPU Rowhammer, memory bit
+                flips, model weights, and why this research matters.
+              </p>
+              <a
+                class="project-link"
+                href="https://www.youtube.com/watch?v=C8D_YHV-Xx8"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Watch talk <span>↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="mantra" id="about" aria-label="Areas of interest">
+        <p class="mantra-label">Right now, I'm curious about</p>
+        <p class="mantra-copy">
+          <span>Semiconductor devices</span>
+          <span>Quantum materials</span>
+          <span>Photonics</span>
+          <span>What happens when things break</span>
+        </p>
+      </section>
+
+      <section class="detail-grid">
+        <article class="detail-section">
+          <p class="detail-label">01 / Leadership</p>
+          <h2>Good work is rarely solo.</h2>
+          <div class="detail-item">
+            <div>
+              <strong>CyberPatriot</strong>
+              <span>Team captain · 2025–26</span>
+            </div>
+            <p>
+              Gold semifinalist. Third in Texas. Linux hardening, Cisco
+              configuration, and mentoring teammates.
+            </p>
+          </div>
+        </article>
+
+        <article class="detail-section">
+          <p class="detail-label">02 / Community</p>
+          <h2>Ideas land better in human hands.</h2>
+          <div class="detail-item">
+            <div>
+              <strong>STEM mentor</strong>
+              <span>Campbell Memorial Library · 2026</span>
+            </div>
+            <p>
+              Led weekly hands-on engineering activities for more than 50
+              elementary students.
+            </p>
+          </div>
+          <div class="detail-item">
+            <div>
+              <strong>STEM tutor</strong>
+              <span>Salvation Army Kroc Center · 2024–25</span>
+            </div>
+            <p>
+              Helped more than 20 K–6 students build confidence in mathematics.
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-cta">
+        <p>Have something worth figuring out?</p>
+        <a href="mailto:lbp1@rice.edu">Let's talk <span>↗</span></a>
       </div>
-
-      <div class="column">
-        <section class="teams-card">
-          <h2>People &amp; teams</h2>
-          <h3>CyberPatriot, team captain <span>2025–26</span></h3>
-          <p>Gold Tier semifinalist, 3rd in the Texas State Round. Linux hardening, Cisco configuration, and mentoring.</p>
-          <h3>STEM mentor, Campbell Memorial Library <span>2026</span></h3>
-          <p>Weekly hands-on engineering for 50+ elementary students.</p>
-          <h3>STEM tutor, Salvation Army Kroc Center <span>2024–25</span></h3>
-          <p>Math with 20+ K–6 students.</p>
-        </section>
-
-        <section class="talk-card">
-          <h2>Talks</h2>
-          <h3>A Story of Llamas and Hammers <span>June 2026</span></h3>
-          <p>My solo BSidesSATX talk on GPU Rowhammer: how flipping bits in memory can corrupt AI model weights or escalate privileges, and what defenses can do. Built on the GPUHammer and GPUBreach papers, with my own Python visuals. <a href="https://www.youtube.com/watch?v=C8D_YHV-Xx8">Watch it</a></p>
-        </section>
+      <div class="footer-meta">
+        <span>© 2026 Ludwig Perez</span>
+        <div>
+          <a
+            href="https://github.com/the-wig"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/ludwig-perez"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </div>
       </div>
-
-      <div class="column">
-        <section class="toolbox-card">
-          <h2>Toolbox</h2>
-          <dl class="toolbox">
-            <dt>Code</dt>
-            <dd>Python, C/C++, Java, Bash, Verilog</dd>
-            <dt>Tools</dt>
-            <dd>Linux, Git, Docker, cocotb, Icarus Verilog, CAD</dd>
-            <dt>Hands</dt>
-            <dd>3D printing, breadboarding, soldering, woodworking</dd>
-            <dt>Certified</dt>
-            <dd>PCEP (Python), IT Specialist (Java)</dd>
-            <dt>Speaks</dt>
-            <dd>English, Spanish</dd>
-            <dt>Competition</dt>
-            <dd>9th nationally, UCF programming competition, Division I (2025)</dd>
-          </dl>
-        </section>
-      </div>
-    </div>
-
-    <footer>Last updated December 2026</footer>
-  </main>
-</body>
-
+    </footer>
+  </body>
 </html>
